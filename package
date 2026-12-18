@@ -1,0 +1,13 @@
+{
+  "name": "the-president-nation-management-simulator",
+  "version": "1.0.0",
+  "description": "Nation Management Simulator berbasis Node.js, Express, dan EJS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.21.2"
+  }
+}
